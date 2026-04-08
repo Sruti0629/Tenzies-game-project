@@ -1,16 +1,34 @@
-# React + Vite
+# Tenzies Game 🎲
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple **Tenzies game** built with **React** and **Vite**. Roll the dice, hold the ones you want, and try to get all dice showing the same number! 🎉  
 
-Currently, two official plugins are available:
+When you win, **confetti** celebrates your victory.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Roll dice and hold them between turns  
+- Track the number of rolls  
+- Confetti animation on win 🎊  
+- Built with **React** and **Vite** for fast development  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Play
+
+1. Click **Roll** to roll all dice.  
+2. Click a die to **hold** its number.  
+3. Keep rolling until all dice show the same number.  
+4. Celebrate your win with confetti! 🎉  
+
+---
+
+## Technologies Used
+
+- [React](https://reactjs.org/)  
+- [Vite](https://vitejs.dev/)  
+- [React Confetti](https://www.npmjs.com/package/react-confetti)  
+- CSS for styling  
+
+---
